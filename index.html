@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maria DAKIR — IT Consultant & Product Strategist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav id="navbar">
+      <div class="nav-logo">MD<span class="accent">.</span></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button
+        class="nav-cta"
+        onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"
+      >
+        Hire Me
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="grid-lines"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Available for opportunities
+        </div>
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Maria <span class="accent">DAKIR</span></h1>
+        <div class="hero-typewriter">
+          <span class="tw-prefix">I'm a&nbsp;</span>
+          <span class="tw-text" id="typewriter"></span>
+          <span class="tw-cursor">|</span>
+        </div>
+        <p class="hero-sub">
+          Results-driven IT Consultant & Product Strategist with 3+ years
+          bridging business needs and technology solutions across Lectra
+          <span class="accent">Burberry</span>,
+          <span class="accent">Alo Yoga</span> &
+          <span class="accent">Fruit of the Loom</span>.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View Work</a>
+          <a href="#contact" class="btn-outline">Get in Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">3+</span
+            ><span class="stat-label">Years Exp.</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">3</span
+            ><span class="stat-label">Enterprise Brands</span>
+          </div>
+          <div class="stat-divider "></div>
+          <div class="stat">
+            <span class="stat-num">2</span
+            ><span class="stat-label">SaaS Products</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-ring">
+          <div class="avatar-inner">
+            <img src="hero-avatar.png" alt="Maria DAKIR" class="avatar-photo" />
+            <svg
+              style="display:none"
+              viewBox="0 0 200 200"
+              class="avatar-svg"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <linearGradient
+                  id="avatarGrad"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" style="stop-color:#7c3aed" />
+                  <stop offset="100%" style="stop-color:#a855f7" />
+                </linearGradient>
+              </defs>
+              <!-- Body -->
+              <ellipse
+                cx="100"
+                cy="160"
+                rx="55"
+                ry="35"
+                fill="url(#avatarGrad)"
+                opacity="0.9"
+              />
+              <!-- Jacket -->
+              <path
+                d="M58 145 Q65 120 100 118 Q135 120 142 145 Q120 155 100 158 Q80 155 58 145Z"
+                fill="#1e1b4b"
+              />
+              <path
+                d="M100 118 L95 138 L100 158 L105 138 Z"
+                fill="white"
+                opacity="0.15"
+              />
+              <!-- Neck -->
+              <rect
+                x="92"
+                y="105"
+                width="16"
+                height="18"
+                rx="4"
+                fill="#f4c2a1"
+              />
+              <!-- Head -->
+              <ellipse cx="100" cy="88" rx="32" ry="36" fill="#f4c2a1" />
+              <!-- Hair -->
+              <path
+                d="M68 82 Q70 52 100 48 Q130 52 132 82 Q130 65 100 60 Q70 65 68 82Z"
+                fill="#1a1a2e"
+              />
+              <path d="M68 82 Q66 75 70 68 Q68 78 72 85Z" fill="#1a1a2e" />
+              <path d="M132 82 Q134 75 130 68 Q132 78 128 85Z" fill="#1a1a2e" />
+              <!-- Eyes -->
+              <ellipse cx="88" cy="90" rx="5" ry="6" fill="white" />
+              <ellipse cx="112" cy="90" rx="5" ry="6" fill="white" />
+              <ellipse cx="89" cy="91" rx="3" ry="4" fill="#1a1a2e" />
+              <ellipse cx="113" cy="91" rx="3" ry="4" fill="#1a1a2e" />
+              <ellipse cx="90" cy="90" rx="1" ry="1" fill="white" />
+              <ellipse cx="114" cy="90" rx="1" ry="1" fill="white" />
+              <!-- Eyebrows -->
+              <path
+                d="M83 83 Q88 80 93 83"
+                stroke="#1a1a2e"
+                stroke-width="2"
+                fill="none"
+                stroke-linecap="round"
+              />
+              <path
+                d="M107 83 Q112 80 117 83"
+                stroke="#1a1a2e"
+                stroke-width="2"
+                fill="none"
+                stroke-linecap="round"
+              />
+              <!-- Nose -->
+              <path
+                d="M98 96 Q100 100 102 96"
+                stroke="#d4a574"
+                stroke-width="1.5"
+                fill="none"
+                stroke-linecap="round"
+              />
+              <!-- Smile -->
+              <path
+                d="M90 106 Q100 113 110 106"
+                stroke="#c0774a"
+                stroke-width="2"
+                fill="none"
+                stroke-linecap="round"
+              />
+              <!-- Laptop -->
+              <rect
+                x="60"
+                y="158"
+                width="80"
+                height="5"
+                rx="2"
+                fill="#2d2b55"
+              />
+              <rect
+                x="65"
+                y="140"
+                width="70"
+                height="22"
+                rx="3"
+                fill="#1e1b4b"
+              />
+              <rect
+                x="68"
+                y="143"
+                width="64"
+                height="16"
+                rx="2"
+                fill="#0f0e2e"
+              />
+              <!-- Code on screen -->
+              <rect
+                x="70"
+                y="145"
+                width="30"
+                height="2"
+                rx="1"
+                fill="#7c3aed"
+                opacity="0.8"
+              />
+              <rect
+                x="70"
+                y="149"
+                width="45"
+                height="2"
+                rx="1"
+                fill="#a855f7"
+                opacity="0.6"
+              />
+              <rect
+                x="70"
+                y="153"
+                width="25"
+                height="2"
+                rx="1"
+                fill="#7c3aed"
+                opacity="0.5"
+              />
+            </svg>
+          </div>
+          <div class="orbit orbit-1">
+            <div class="planet p-js">JS</div>
+          </div>
+          <div class="orbit orbit-2">
+            <div class="planet p-ts">TS</div>
+          </div>
+          <div class="orbit orbit-4">
+            <div class="planet p-po">PO</div>
+          </div>
+          <div class="orbit orbit-3">
+            <div class="planet p-node">Node</div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// who I am</span>
+          <h2>About <span class="accent">Me</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm an <strong>IT Consultant & Product Strategist</strong> based
+              in Casablanca, Morocco. With a Software Engineering degree from
+              Mundiapolis University and hands-on experience at Akkodis, I
+              specialise in bridging the gap between complex business
+              requirements and high-quality technology delivery.
+            </p>
+            <p>
+              I've led product ownership for global fashion brands on enterprise
+              PLM platforms, managed multi-geography stakeholder relationships,
+              and built internal tools from scratch — all while maintaining a
+              sharp focus on quality and user experience.
+            </p>
+            <p>
+              Currently seeking a
+              <span class="accent">consulting or product management</span>
+            </p>
+            <div class="about-details">
+              <div class="detail-item">
+                <span class="detail-icon">📍</span>
+                <span>Casablanca, Morocco</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-icon">🎓</span>
+                <span>Software Engineering, Mundiapolis University</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-icon">🌍</span>
+                <span
+                  >Arabic (native) · French (fluent) · English
+                  (professional)</span
+                >
+              </div>
+              <div class="detail-item">
+                <span class="detail-icon">🔗</span>
+                <a
+                  href="https://linkedin.com/in/eng-maria-dakir"
+                  target="_blank"
+                  class="accent"
+                  >linkedin.com/in/eng-maria-dakir</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="about-cards">
+            <div class="about-card">
+              <div class="card-icon">🏆</div>
+              <h4>Enterprise PO</h4>
+              <p>
+                Led product strategy for Burberry, one of the world's most
+                recognised luxury brands
+              </p>
+            </div>
+            <div class="about-card">
+              <div class="card-icon">🌐</div>
+              <h4>Multi-brand</h4>
+              <p>
+                Simultaneously owned 3 enterprise products across different
+                market segments
+              </p>
+            </div>
+            <div class="about-card">
+              <div class="card-icon">⚙️</div>
+              <h4>Quality Lead</h4>
+              <p>
+                Established team quality standards serving as reference across
+                delivery cycles
+              </p>
+            </div>
+            <div class="about-card">
+              <div class="card-icon">🚀</div>
+              <h4>SaaS Founder</h4>
+              <p>
+                Independently building a B2B SaaS product with full-stack skills
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="experience section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// where I've worked</span>
+          <h2>Work <span class="accent">Experience</span></h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item active">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="tc-header">
+                <div>
+                  <h3>IT Consultant & Product Owner</h3>
+                  <p class="tc-company">Akkodis — Lectra Project</p>
+                </div>
+                <span class="tc-date">Apr 2023 – Present</span>
+              </div>
+              <div class="tc-clients">
+                <span class="client-tag burberry"
+                  >Burberry <small>(Backup PO)</small></span
+                >
+                <span class="client-tag alo">Alo Yoga <small>(PO)</small></span>
+                <span class="client-tag fotl"
+                  >Fruit of the Loom <small>(PO)</small></span
+                >
+              </div>
+              <ul class="tc-bullets">
+                <li>
+                  Led end-to-end product ownership for major fashion brands on a
+                  PLM platform, defining requirements, prioritising backlogs,
+                  and aligning delivery with business objectives
+                </li>
+                <li>
+                  Acted as primary point of contact between client stakeholders
+                  and the technical team, translating complex business needs
+                  into actionable specifications
+                </li>
+                <li>
+                  Designed and enforced quality processes across the team,
+                  reducing delivery defects and improving release confidence
+                </li>
+                <li>
+                  Conducted code reviews, testing, and validation of
+                  deliverables to ensure solution quality and performance
+                  standards
+                </li>
+                <li>
+                  Collaborated with international subsidiaries to gather
+                  requirements, analyse specifications, and deliver integrated
+                  solutions
+                </li>
+                <li>
+                  Onboarded and mentored new team members, accelerating their
+                  integration and productivity
+                </li>
+              </ul>
+              <div class="tc-tags">
+                <span>PLM</span><span>Product Ownership</span><span>Agile</span
+                ><span>Stakeholder Management</span
+                ><span>Quality Assurance</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="tc-header">
+                <div>
+                  <h3>Software Engineering Intern</h3>
+                  <p class="tc-company">Akkodis — PLM Lab Project</p>
+                </div>
+                <span class="tc-date">Feb 2023 – Aug 2023</span>
+              </div>
+              <ul class="tc-bullets">
+                <li>
+                  Designed UX/UI for an internal PLM lab application, applying
+                  user-centered design principles
+                </li>
+                <li>
+                  Architected and built backend microservices and database
+                  structures for scalable data management
+                </li>
+                <li>
+                  Implemented automated tests to validate functionality and
+                  performance across service layers
+                </li>
+              </ul>
+              <div class="tc-tags">
+                <span>UX/UI Design</span><span>Node.js</span><span>MongoDB</span
+                ><span>Microservices</span><span>Testing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// what I work with</span>
+          <h2>Skills & <span class="accent">Expertise</span></h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <div class="sc-icon">💼</div>
+            <h3>Consulting</h3>
+            <div class="skill-tags">
+              <span>Requirements Gathering</span>
+              <span>Stakeholder Management</span>
+              <span>Business Analysis</span>
+              <span>Process Improvement</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="sc-icon">📋</div>
+            <h3>Product</h3>
+            <div class="skill-tags">
+              <span>Product Ownership</span>
+              <span>Backlog Management</span>
+              <span>Agile / Scrum</span>
+              <span>UX/UI Design</span>
+              <span>Roadmapping</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="sc-icon">⚡</div>
+            <h3>Technical</h3>
+            <div class="skill-pills">
+              <span class="pill js">JavaScript</span>
+              <span class="pill node">Node.js</span>
+              <span class="pill mongo">MongoDB</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <div class="sc-icon">🏭</div>
+            <h3>Domain</h3>
+            <div class="skill-tags">
+              <span>PLM (Lectra/Kubix)</span>
+              <span>Fashion & Retail Tech</span>
+              <span>ERP Integration</span>
+              <span>Enterprise SaaS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-bar">
+          <div class="tech-scroll">
+            <div class="tech-items">
+              <span>JavaScript</span><span>Node.js</span> <span>MongoDB</span
+              ><span>PLM</span> <span>Agile/Scrum</span><span>UX Design</span
+              ><span>Product Ownership</span>
+              <!-- duplicate for seamless loop -->
+              <span>JavaScript</span><span>Node.js</span><span>MongoDB</span
+              ><span>PLM</span> <span>Agile/Scrum</span><span>UX Design</span
+              ><span>Product Ownership</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// what I've built</span>
+          <h2>Featured <span class="accent">Projects</span></h2>
+        </div>
+        <div class="projects-list">
+          <div class="project-card featured left">
+            <div class="project-info">
+              <span class="project-label">Featured Project</span>
+              <h3>Elegance Cars</h3>
+              <div class="project-desc">
+                <p>
+                  A full-stack luxury car rental platform with sleek UI,
+                  real-time booking management, and an admin dashboard. Built
+                  with Next.js 15, MongoDB, and deployed on Vercel. Designed for
+                  seamless UX across all devices.
+                </p>
+              </div>
+              <div class="project-tech">
+                <span>Next.js 15</span><span>MongoDB</span
+                ><span>Tailwind CSS</span><span>TypeScript</span>
+              </div>
+              <div class="project-links">
+                <span class="link-icon" title="Private Repository"
+                  >🔒 Private</span
+                >
+              </div>
+            </div>
+            <div class="project-image">
+              <div class="project-mockup">
+                <div class="mockup-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mockup-screen mockup-screen--photo">
+                  <img src="elegance-screenshot.png" alt="Elegance Cars" class="mockup-screenshot" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card featured right">
+            <div class="project-image">
+              <div class="project-mockup">
+                <div class="mockup-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mockup-screen mockup-screen--photo">
+                  <img src="pharma-screenshot.png" alt="PharmaDesk" class="mockup-screenshot" />
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-label">Featured Project</span>
+              <h3>PharmaDesk</h3>
+              <div class="project-desc">
+                <p>
+                  A B2B SaaS platform for parapharmacy management: inventory
+                  tracking, sales analytics, and supplier management in one
+                  unified dashboard.
+                </p>
+              </div>
+              <div class="project-tech">
+                <span>Next.js 16</span><span>Prisma</span><span>SQLite</span
+                ><span>TypeScript</span>
+              </div>
+              <div class="project-links">
+                <span class="link-icon" title="In Progress"
+                  >🚧 In Progress</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card featured left">
+            <div class="project-info">
+              <span class="project-label">Enterprise Work</span>
+              <h3>PLM Platform — Lectra / Kubix</h3>
+              <div class="project-desc">
+                <p>
+                  Owned and drove the PLM (Product Lifecycle Management)
+                  platform for three global fashion brands: Burberry, Alo Yoga,
+                  and Fruit of the Loom. Defined backlogs, gathered requirements
+                  from international subsidiaries, enforced quality standards,
+                  and delivered integrated solutions at enterprise scale.
+                </p>
+              </div>
+              <div class="project-tech">
+                <span>PLM / Kubix</span><span>Agile / Scrum</span
+                ><span>Enterprise SaaS</span><span>UX Design</span>
+              </div>
+              <div class="project-links">
+                <span class="link-icon">🏢 Enterprise</span>
+              </div>
+            </div>
+            <div class="project-image">
+              <div class="project-mockup">
+                <div class="mockup-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mockup-screen plm">
+                  <div class="plm-header"></div>
+                  <div class="plm-body">
+                    <div class="plm-col">
+                      <div class="plm-item"></div>
+                      <div class="plm-item short"></div>
+                      <div class="plm-item"></div>
+                    </div>
+                    <div class="plm-col">
+                      <div class="plm-item short"></div>
+                      <div class="plm-item"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// get in touch</span>
+          <h2>Let's <span class="accent">Connect</span></h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-text">
+            <p>
+              I'm currently looking to join a cross-functional team that values
+              improving people's lives through accessible design and smart
+              technology. Have a project in mind or want to chat about a role?
+              Let's connect.
+            </p>
+            <div class="contact-info">
+              <a href="mailto:eng.mariadakir@gmail.com" class="contact-item">
+                <div class="ci-icon">✉️</div>
+                <div>
+                  <span class="ci-label">Email</span>
+                  <span class="ci-value">eng.mariadakir@gmail.com</span>
+                </div>
+              </a>
+
+              <a
+                href="https://linkedin.com/in/eng-maria-dakir"
+                target="_blank"
+                class="contact-item"
+              >
+                <div class="ci-icon">💼</div>
+                <div>
+                  <span class="ci-label">LinkedIn</span>
+                  <span class="ci-value">eng-maria-dakir</span>
+                </div>
+              </a>
+              <div class="contact-item">
+                <div class="ci-icon">📍</div>
+                <div>
+                  <span class="ci-label">Location</span>
+                  <span class="ci-value"
+                    >Casablanca, Morocco · Open to BE & UK</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="your@email.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                placeholder="What's this about?"
+              />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                rows="5"
+                placeholder="Tell me about your project or opportunity..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">
+              <span id="btn-text">Send Message</span>
+            </button>
+            <div id="form-success" class="form-success" style="display:none">
+              Message ready! Please send it to
+              <a href="mailto:eng.mariadakir@gmail.com"
+                >eng.mariadakir@gmail.com</a
+              >
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">MD<span class="accent">.</span></div>
+          <p>Designed & Built by Maria DAKIR · 2026</p>
+          <div class="footer-links">
+            <a href="mailto:eng.mariadakir@gmail.com">Email</a>
+            <a href="https://linkedin.com/in/eng-maria-dakir" target="_blank"
+              >LinkedIn</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
