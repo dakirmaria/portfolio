@@ -63,16 +63,40 @@ document.querySelectorAll(
   observer.observe(el);
 });
 
-// Contact form — open mailto
-function handleSubmit(e) {
+// Contact form — Web3Forms
+async function handleSubmit(e) {
   e.preventDefault();
-  const name = document.getElementById('name').value;
-  const subject = document.getElementById('subject').value || 'Portfolio Contact';
-  const message = document.getElementById('message').value;
-  const body = `Hi Maria,%0A%0A${encodeURIComponent(message)}%0A%0ABest,%0A${encodeURIComponent(name)}`;
-  window.location.href = `mailto:eng.mariadakir@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
-  document.getElementById('form-success').style.display = 'block';
-  document.getElementById('btn-text').textContent = 'Opening Email...';
+  const btn = document.getElementById('btn-text');
+  btn.textContent = 'Sending...';
+
+  const data = {
+    access_key: '8f377138-3893-4d61-bc04-3fe6e4aacedf',
+    name: document.getElementById('name').value,
+    email: document.getElementById('email').value,
+    subject: document.getElementById('subject').value || 'Portfolio Contact',
+    message: document.getElementById('message').value,
+  };
+
+  try {
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(data),
+    });
+    const json = await res.json();
+    if (json.success) {
+      document.getElementById('form-success').style.display = 'block';
+      document.getElementById('form-success').textContent = 'Message sent! I\'ll get back to you soon.';
+      e.target.reset();
+      btn.textContent = 'Sent!';
+    } else {
+      btn.textContent = 'Send Message';
+      alert('Something went wrong. Please email me directly at eng.mariadakir@gmail.com');
+    }
+  } catch {
+    btn.textContent = 'Send Message';
+    alert('Network error. Please email me directly at eng.mariadakir@gmail.com');
+  }
 }
 
 // Active nav link highlight on scroll
